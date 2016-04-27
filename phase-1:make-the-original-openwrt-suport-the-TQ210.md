@@ -1,4 +1,4 @@
-# >2016-04-28 2:26
+>2016-04-28 2:26
 
 (1)I add the s5pv210 to the openwrt-trunk.
 
