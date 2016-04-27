@@ -1,3 +1,1 @@
-2016-04-28(2:19)
-(1)I add the s5pv210 to the openwrt-trunk.
-(2)change the include/kernel.mk and include/kernel-default.mk to make the kernel source package's format to be bz2,while the original format is xz.
+
